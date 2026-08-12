@@ -1,6 +1,0 @@
- Adicionar uma lista contendo cinco comandos do Git.
-git init: Inicia um repositório local.
-git clone: Baixa um repositório da internet.
-git add: Seleciona arquivos alterados.
-git commit: Salva as alterações localmente.
-git push: Envia o código salvo para a nuvem.
